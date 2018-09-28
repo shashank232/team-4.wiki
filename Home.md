@@ -1,4 +1,4 @@
-                                               ###  PERTINENT DOCUMENT
+### PERTINENT DOCUMENT
 
 
 ## 1.FAMA drawers 
