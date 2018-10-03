@@ -56,29 +56,19 @@ In most of the pharmacies names of the medicines and rack and the place where th
 |sl.no|Components of parts used|Mechanism or working principle identified|Links|
 |---|---|---|---|	
 |1.|Sensors|Transducer that converts mechanical change into electrical signal|https://www.iitk.ac.in/tkic/workshop/robotics/ppt/day2/Sensors%20and%20Actuators.pdf|
-|---|---|---|---|
 |2.|Metal plates|Covers the outer body|https://ieonline.microsoft.com/#ieslice|
-|---|---|---|---|
 |3.|Metal rods|For moving mechanism|https://www.youtube.com/watch?v=yNolVB_Tavc|
-|---|---|---|---|
 |4.|D.C motor|To rotation movements|https://www.indiamart.com/skelectriccompany/single-phase-d-c-motor.ht|
-|---|---|---|---|
 |5.|Connectors and cables |Connecting and electrical supply|
-|---|---|---|
 
 ## Cost of each item
 |sl.no |Item|Cost|
 |---|---|---|
 |1.|Sensors|2000|
-|---|---|---|
 |2.|Metal plates|1000|
-|---|---|---|
 |3.|Metal rods|1000|
-|---|---|---|
 |4.|D.C motor|500|
-|---|---|---|
 |5.|Cables and connectors|500|
-|---|---|---| 
 
 Total cost= 5000
 
